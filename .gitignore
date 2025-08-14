@@ -1,0 +1,51 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test files with sensitive data
+test-*.js
+test-*.json
+
+# Unnecessary files
+bypass.html
+server.js.corrupted
+verifymyage-nucleus-adult-vma-c2569f7f35f3/
+verifymyage-nucleus-adult-vma-c2569f7f35f3.zip
+.claude/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# Ngrok config
+ngrok.yml
+.ngrok2/
+
+# API keys and secrets
+*.key
+*.pem
+*.cert
+
+# Backup files
+*.backup
+*.bak
